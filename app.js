@@ -11,6 +11,7 @@
     ["models", "利用モデル"],
     ["comment", "ひとこと"],
     ["updated", "最終更新日"],
+    ["version", "バージョン"],
   ];
 
   const $ = (id) => document.getElementById(id);

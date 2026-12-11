@@ -16,6 +16,7 @@
 //     models   : 主な利用モデル
 //     comment  : ひとこと
 //     updated  : 最終更新日
+//     version  : バージョン
 //   cover    : カード全面に敷く画像（サイトルートからの相対パス。例: thumbs/xxx.png）任意
 //   icon     : カード中央に置くアイコン（build/web からの相対パス）。cover も icon も無ければタイトル文字
 //   pixel    : 画像がドット絵なら true（拡大時にぼかさない）
@@ -103,7 +104,8 @@ window.GAMES = [
       controls: "マウス＆キーボード、パッドどちらでも",
       models: "Opus 5.5",
       comment: "デバッグとバランス調整が間に合ってないです",
-      updated: "2026/12/08",
+      updated: "2026/12/11",
+      version: "ver0.1.6",
     },
     cover: "thumbs/BEAK_AND_BLADE.png",
     icon: null,
